@@ -14,6 +14,17 @@ import FunCar from './functionBased';
 import ArrayMap from './ArrayMapping';
 import CarList1 from './function_Connect1';
 import Click1 from './Onclick_1';
+import Normal1 from './functionBase1';
+import Normal2 from './functionBase2';
+import Normal3 from './functionBase3';
+import Normal4 from './functionBase4';
+import FuncButton from './funcBaseButton';
+import FuncButton1 from './funcBaseButton1';
+import FuncButton2 from './funcBaseButton2';
+import FuncButton3 from './funcBaseButton3';
+import DataPass1 from './datapass1';
+import UseContext1 from './useContext1';
+
 function App() {
   return (
     <div className="App">
@@ -50,6 +61,16 @@ function App() {
         <br></br>
         <CarList1 />
         <Click1 />
+        <Normal1 />
+        <Normal2 />
+        <Normal3 />
+        <Normal4 />
+        <FuncButton />
+        <FuncButton1 />
+        <FuncButton2 />
+        <FuncButton3 />
+        <DataPass1 />
+        <UseContext1 />
     </div>
   );
 }
